@@ -58,22 +58,45 @@ function initMeasures(){
 }
 // Utilitários de países (dados locais ~60 kB somente em páginas relevantes)
 let countryCache;
-async function getCountries(){if(countryCache)return countryCache;const r=await fetch('../assets/paises-ws.json',{cache:'force-cache'});if(!r.ok)throw Error('Não foi possível carregar a base de países.');countryCache=await r.json();return countryCache;}
+async function getCountries(){if(countryCache)return countryCache;const r=await fetch('../assets/paises-ws.json?v=20261128',{cache:'default'});if(!r.ok)throw Error('Não foi possível carregar a base de países.');countryCache=await r.json();return countryCache;}
 function optionCountries(arr,selected){return arr.map(c=>`<option value="${clean(c.id)}" ${c.id===selected?'selected':''}>${clean(c.nome)}</option>`).join('')}
-function countryFmt(country){return `<span class="ws13-country-flag" aria-label="Bandeira">${escFlag(country.id)}</span><strong>${clean(country.nome)}</strong>`+line('Nome original',country.original||'Não informado')+line('Capital',country.capital||'Não informada')+line('Idioma(s)',country.idiomas.length?country.idiomas.join(', '):'Não cadastrado')+line('Gentílico em português',country.gentilico||'Não revisado nesta base')+(country.gentilico?'':line('Gentílico em inglês',country.gentilicoOriginal||'Não informado'))+line('Continente',country.continente||'Não informado')+line('Moeda(s)',country.moedas.length?country.moedas.join(', '):'Não informada')+line('Prefixo telefônico',country.prefixo||'Não informado')+line('Código ISO',country.id+' / '+(country.iso3||'—'))+(country.area?line('Área',nf(country.area,0)+' km²'):'');}
-function initCountries(){let countries=[];const country=$('country-select'),compare=$('country-compare');
- const search=$('country-search'),cont=$('country-continent');
- async function load(){try{countries=await getCountries();country.innerHTML=optionCountries(countries,'BR');compare.innerHTML=optionCountries(countries,'JP');
-  const regions=[...new Set(countries.map(c=>c.continente).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR'));cont.innerHTML='<option value="todos">Todos os continentes</option>'+regions.map(x=>`<option>${clean(x)}</option>`).join('');msg(`${countries.length} países e territórios disponíveis. Selecione um para consultar.`);}
-  catch(e){msg(e.message,true)} }
- function refresh(){const q=search.value.trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const reg=cont.value;const selected=country.value;
-  const hits=countries.filter(c=>(reg==='todos'||c.continente===reg)&&[c.nome,c.capital,c.original,...c.idiomas,c.id].filter(Boolean).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(q));
-  country.innerHTML=optionCountries(hits,selected);msg(`${hits.length} países e territórios encontrados.`);
+function countryFmt(c){
+ const cash=(c.moedasDetalhadas||[]).map(m=>m.nome+' ('+m.codigo+')').join(', ')||'Não informada';
+ const fusos=(c.fusosIana||[]).join(', ')+(c.fusosTotal>5?' e outros':'');
+ const row=(label,value)=>line(label,value||'Não informado');
+ return `<div class="ws-world-result"><div class="ws-world-heading"><span class="ws-world-bigflag" aria-label="Bandeira">${escFlag(c.id)}</span><div><strong>${clean(c.nome)}</strong><small>${clean(c.original||'Nome local não registrado')}</small></div></div><p class="ws-world-summary">${clean(c.resumo||'Dados gerais disponíveis na ficha.')}</p><div class="ws-world-tags"><span>${clean(c.continente||'Região não informada')}</span><span>ISO: ${clean(c.id)} / ${clean(c.iso3||'—')}</span>${c.dominioPais?`<span>Domínio: ${clean(c.dominioPais)}</span>`:''}</div>${row('Capital',c.capital||'Não se aplica / não informada')}${row('Gentílico em português',c.gentilico||'Sem forma padronizada verificada')}${row('Idioma(s)',(c.idiomas||[]).join(', '))}${row('Moeda(s)',cash)}${row('Prefixo telefônico',c.prefixo)}${row('Área territorial',c.area?nf(c.area,0)+' km²':'Não informada')}${row('Fuso(s) horário(s) IANA',fusos)}${row('Códigos ISO',c.id+' / '+(c.iso3||'—'))}<p class="ws13-result-note">Referência geral do catálogo, consolidada em 28/11/2026; confirme dados sujeitos a mudanças com autoridades oficiais.</p></div>`;
+}
+function initCountries(){
+ let countries=[],hits=[],show=24;
+ const country=$('country-select'),compare=$('country-compare'),search=$('country-search'),cont=$('country-continent');
+ const grid=$('ws-world-grid'),more=$('ws-world-more'),count=$('ws-world-count');
+ const norm=(s)=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const chooser=(arr,sel)=>arr.map(c=>`<option value="${clean(c.id)}" ${c.id===sel?'selected':''}>${clean(c.nome)}</option>`).join('');
+ function cards(){
+  if(!grid)return;
+  grid.innerHTML=hits.slice(0,show).map(c=>`<button class="ws-world-card" type="button" data-iso="${clean(c.id)}" aria-label="Abrir ficha de ${clean(c.nome)}"><span class="ws-world-flag" aria-hidden="true">${escFlag(c.id)}</span><strong>${clean(c.nome)}</strong><small>${clean(c.capital?'Capital: '+c.capital:'Capital não informada')}<br>${clean((c.moedasDetalhadas||[]).map(m=>m.nome).slice(0,2).join(', ')||'Moeda não informada')}</small></button>`).join('');
+  if(more)more.hidden=hits.length<=show;
+  if(count)count.textContent=`${hits.length} entrada${hits.length===1?'':'s'}`;
  }
- function view(){const c=countries.find(c=>c.id===country.value);if(!c)return msg('Selecione um país.',true);if(!use())return;const c2=$('country-compare').hidden?null:countries.find(x=>x.id===compare.value);
-  if(c2)output('Comparação de países',`<div class="ws13-country-columns"><div>${countryFmt(c)}</div><div>${countryFmt(c2)}</div></div>`);
-  else output('Informações de '+c.nome,countryFmt(c));}
- search.addEventListener('input',refresh);cont.addEventListener('change',refresh);$('country-view').addEventListener('click',view);$('country-compare-btn').addEventListener('click',()=>{compare.hidden=!compare.hidden;$('country-compare-btn').textContent=compare.hidden?'Comparar países':'Ocultar comparação';});
+ function refresh(){
+  const q=norm(search.value.trim()),reg=cont.value,selected=country.value;
+  hits=countries.filter(c=>(reg==='todos'||c.continente===reg)&&norm([c.nome,c.capital,c.original,c.gentilico,c.gentilicoOriginal,c.continente,c.id,c.iso3,c.prefixo,...(c.idiomas||[]),...(c.moedasDetalhadas||[]).flatMap(x=>[x.nome,x.codigo])].filter(Boolean).join(' ')).includes(q));
+  country.innerHTML=chooser(hits,selected);show=24;cards();msg(`${hits.length} países e territórios encontrados.`);
+ }
+ async function load(){try{
+  countries=await getCountries();country.innerHTML=chooser(countries,'BR');compare.innerHTML=chooser(countries,'JP');
+  const regions=[...new Set(countries.map(c=>c.continente).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
+  cont.innerHTML='<option value="todos">Todos os continentes</option>'+regions.map(x=>`<option>${clean(x)}</option>`).join('');
+  hits=countries;cards();msg(`${countries.length} países e territórios disponíveis. Selecione um para consultar.`);
+ }catch(e){msg(e.message,true)}}
+ function view(){const c=countries.find(c=>c.id===country.value);if(!c)return msg('Selecione um país.',true);if(!use())return;
+  const c2=compare.hidden?null:countries.find(x=>x.id===compare.value);
+  output(c2?'Comparação de países':'Informações de '+c.nome,c2?`<div class="ws13-country-columns"><div>${countryFmt(c)}</div><div>${countryFmt(c2)}</div></div>`:countryFmt(c));
+ }
+ search.addEventListener('input',refresh);cont.addEventListener('change',refresh);$('country-view').addEventListener('click',view);
+ $('country-compare-btn').addEventListener('click',()=>{compare.hidden=!compare.hidden;$('country-compare-btn').textContent=compare.hidden?'Comparar países':'Ocultar comparação'});
+ if(grid)grid.addEventListener('click',e=>{const btn=e.target.closest('[data-iso]');if(!btn)return;country.value=btn.dataset.iso;view();$('ws13-output').scrollIntoView({behavior:'smooth',block:'nearest'});});
+ if(more)more.addEventListener('click',()=>{show+=24;cards()});
  load();
 }
 
