@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dellsoares.github.io/ws-tools/sitemap.xml
+Sitemap: https://dellsoares.github.io/tools/sitemap.xml

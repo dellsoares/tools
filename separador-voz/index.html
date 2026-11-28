@@ -1,86 +1,84 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="pt-BR"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07162f">
-<title>Separador de Faixas WS com IA grátis | WS Tools</title><meta name="description" content="Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio."><meta name="robots" content="index,follow">
-<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="WS Tools"><meta property="og:title" content="Separador de Faixas WS com IA grátis | WS Tools"><meta property="og:description" content="Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio."><meta property="og:url" content="https://dellsoares.github.io/tools/separador-voz/"><meta property="og:image" content="https://dellsoares.github.io/tools/assets/og-ws-tools.png"><meta property="og:image:alt" content="WS Tools — ferramentas gratuitas online em azul-marinho, azul e dourado"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/logo-wendell.webp" type="image/webp"><link rel="canonical" href="https://dellsoares.github.io/tools/separador-voz/">
-<link rel="stylesheet" href="../assets/styles.css"><link rel="stylesheet" href="../assets/scanner-theme.css"><link rel="stylesheet" href="../assets/ws-additions.css"><link rel="stylesheet" href="../assets/novas-ferramentas.css"><link rel="stylesheet" href="../assets/ferramentas-v11.css">
-<script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embed');</script><script defer src="../assets/ws-usage.js"></script><link rel="stylesheet" href="../assets/separador-voz-ai.css"><script type="module" src="../assets/separador-voz.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dellsoares.github.io/tools/#website","url":"https://dellsoares.github.io/tools/","name":"WS Tools","inLanguage":"pt-BR","creator":{"@id":"https://dellsoares.github.io/tools/#criador"}},{"@type":"WebPage","@id":"https://dellsoares.github.io/tools/separador-voz/#webpage","url":"https://dellsoares.github.io/tools/separador-voz/","name":"Separador de Faixas WS com IA | WS Tools","description":"Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio.","inLanguage":"pt-BR","isPartOf":{"@id":"https://dellsoares.github.io/tools/#website"}},{"@type":"BreadcrumbList","@id":"https://dellsoares.github.io/tools/separador-voz/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"WS Tools","item":"https://dellsoares.github.io/tools/"},{"@type":"ListItem","position":2,"name":"Separador de Faixas WS","item":"https://dellsoares.github.io/tools/separador-voz/"}]},{"@type":"SoftwareApplication","@id":"https://dellsoares.github.io/tools/separador-voz/#app","name":"Separador de Faixas WS","url":"https://dellsoares.github.io/tools/separador-voz/","operatingSystem":"Web","applicationCategory":"UtilitiesApplication","inLanguage":"pt-BR","description":"Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"BRL"},"creator":{"@id":"https://dellsoares.github.io/tools/#criador"}},{"@type":"FAQPage","@id":"https://dellsoares.github.io/tools/separador-voz/#faq","mainEntity":[{"@type":"Question","name":"Quais faixas a ferramenta separa?","acceptedAnswer":{"@type":"Answer","text":"O modelo HT-Demucs gera quatro faixas: voz, bateria, baixo e outros instrumentos. A ferramenta também monta uma faixa instrumental somando bateria, baixo e outros instrumentos."}},{"@type":"Question","name":"A separação usa inteligência artificial?","acceptedAnswer":{"@type":"Answer","text":"Sim. A ferramenta utiliza o modelo HT-Demucs convertido para ONNX e executado no navegador com ONNX Runtime Web."}},{"@type":"Question","name":"Preciso baixar alguma coisa?","acceptedAnswer":{"@type":"Answer","text":"Na primeira utilização, o navegador baixa o modelo de IA, com aproximadamente 166 MB. O arquivo pode ficar armazenado no cache do navegador para usos posteriores."}},{"@type":"Question","name":"Minha música é enviada para um servidor?","acceptedAnswer":{"@type":"Answer","text":"Não. Apenas o modelo de IA e a biblioteca de execução são baixados. O áudio selecionado é processado localmente no navegador."}},{"@type":"Question","name":"A separação fica perfeita?","acceptedAnswer":{"@type":"Answer","text":"Não há garantia de isolamento perfeito. O modelo pode deixar resíduos, artefatos ou partes de outros instrumentos em cada faixa."}},{"@type":"Question","name":"Funciona em celulares?","acceptedAnswer":{"@type":"Answer","text":"Pode funcionar em aparelhos compatíveis, mas a separação exige bastante memória e processamento. Recomenda-se usar Chrome ou Edge em computador com pelo menos 16 GB de RAM."}},{"@type":"Question","name":"Qual é o limite de áudio?","acceptedAnswer":{"@type":"Answer","text":"Nesta versão, o limite é de quatro minutos e 80 MB por arquivo para reduzir o risco de falta de memória no navegador."}}]},{"@type":"Person","@id":"https://dellsoares.github.io/tools/#criador","name":"Wendell Soares","url":"https://wendellsoares.jor.br/"}]}</script><meta name="author" content="Wendell Soares"></head>
-<body><header class="site-header"><div class="container header-inner"><a aria-label="WS Tools — início" class="logo" href="../"><img class="brand-mark" src="../assets/logo-wendell.webp" alt="Logo de Wendell Soares: astronauta azul e dourado" width="52" height="52" decoding="async"><span><strong>WS <em>Tools</em></strong><small>FERRAMENTAS GRATUITAS</small></span></a><nav aria-label="Navegação principal" class="site-nav"><a href="../">Início</a><a href="../#catalogo">Ferramentas</a></nav><a class="nav-contact" href="https://wendellsoares.jor.br/" rel="noopener noreferrer" target="_blank">Sobre o criador ↗</a></div></header>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#07162f" name="theme-color"/>
+<title>Separador de Faixas WS com IA grátis | WS Tools</title><meta content="Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio." name="description"/><meta content="index,follow" name="robots"/>
+<meta content="website" property="og:type"/><meta content="pt_BR" property="og:locale"/><meta content="WS Tools" property="og:site_name"/><meta content="Separador de Faixas WS com IA grátis | WS Tools" property="og:title"/><meta content="Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio." property="og:description"/><meta content="https://dellsoares.github.io/tools/separador-voz/" property="og:url"/><meta content="https://dellsoares.github.io/tools/assets/og-ws-tools.png" property="og:image"/><meta content="WS Tools — ferramentas gratuitas online em azul-marinho, azul e dourado" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="../assets/logo-wendell.webp" rel="icon" type="image/webp"/><link href="https://dellsoares.github.io/tools/separador-voz/" rel="canonical"/>
+<link href="../assets/styles.css" rel="stylesheet"/><link href="../assets/scanner-theme.css" rel="stylesheet"/><link href="../assets/ws-additions.css" rel="stylesheet"/><link href="../assets/novas-ferramentas.css" rel="stylesheet"/><link href="../assets/ferramentas-v11.css" rel="stylesheet"/>
+<script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embed');</script><script defer="" src="../assets/ws-usage.js"></script><link href="../assets/separador-voz-ai.css" rel="stylesheet"/><script src="../assets/separador-voz.js" type="module"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dellsoares.github.io/tools/#website","url":"https://dellsoares.github.io/tools/","name":"WS Tools","inLanguage":"pt-BR","creator":{"@id":"https://dellsoares.github.io/tools/#criador"}},{"@type":"WebPage","@id":"https://dellsoares.github.io/tools/separador-voz/#webpage","url":"https://dellsoares.github.io/tools/separador-voz/","name":"Separador de Faixas WS com IA | WS Tools","description":"Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio.","inLanguage":"pt-BR","isPartOf":{"@id":"https://dellsoares.github.io/tools/#website"}},{"@type":"BreadcrumbList","@id":"https://dellsoares.github.io/tools/separador-voz/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"WS Tools","item":"https://dellsoares.github.io/tools/"},{"@type":"ListItem","position":2,"name":"Separador de Faixas WS","item":"https://dellsoares.github.io/tools/separador-voz/"}]},{"@type":"SoftwareApplication","@id":"https://dellsoares.github.io/tools/separador-voz/#app","name":"Separador de Faixas WS","url":"https://dellsoares.github.io/tools/separador-voz/","operatingSystem":"Web","applicationCategory":"UtilitiesApplication","inLanguage":"pt-BR","description":"Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"BRL"},"creator":{"@id":"https://dellsoares.github.io/tools/#criador"}},{"@type":"FAQPage","@id":"https://dellsoares.github.io/tools/separador-voz/#faq","mainEntity":[{"@type":"Question","name":"Quais faixas a ferramenta separa?","acceptedAnswer":{"@type":"Answer","text":"O modelo HT-Demucs gera quatro faixas: voz, bateria, baixo e outros instrumentos. A ferramenta também monta uma faixa instrumental somando bateria, baixo e outros instrumentos."}},{"@type":"Question","name":"A separação usa inteligência artificial?","acceptedAnswer":{"@type":"Answer","text":"Sim. A ferramenta utiliza o modelo HT-Demucs convertido para ONNX e executado no navegador com ONNX Runtime Web."}},{"@type":"Question","name":"Preciso baixar alguma coisa?","acceptedAnswer":{"@type":"Answer","text":"Na primeira utilização, o navegador baixa o modelo de IA, com aproximadamente 166 MB. O arquivo pode ficar armazenado no cache do navegador para usos posteriores."}},{"@type":"Question","name":"Minha música é enviada para um servidor?","acceptedAnswer":{"@type":"Answer","text":"Não. Apenas o modelo de IA e a biblioteca de execução são baixados. O áudio selecionado é processado localmente no navegador."}},{"@type":"Question","name":"A separação fica perfeita?","acceptedAnswer":{"@type":"Answer","text":"Não há garantia de isolamento perfeito. O modelo pode deixar resíduos, artefatos ou partes de outros instrumentos em cada faixa."}},{"@type":"Question","name":"Funciona em celulares?","acceptedAnswer":{"@type":"Answer","text":"Pode funcionar em aparelhos compatíveis, mas a separação exige bastante memória e processamento. Recomenda-se usar Chrome ou Edge em computador com pelo menos 16 GB de RAM."}},{"@type":"Question","name":"Qual é o limite de áudio?","acceptedAnswer":{"@type":"Answer","text":"Nesta versão, o limite é de quatro minutos e 80 MB por arquivo para reduzir o risco de falta de memória no navegador."}}]},{"@type":"Person","@id":"https://dellsoares.github.io/tools/#criador","name":"Wendell Soares","url":"https://wendellsoares.jor.br/"}]}</script><meta content="Wendell Soares" name="author"/><link href="../assets/ws100.css" rel="stylesheet"/><script defer="" src="../assets/ws-support.js"></script></head>
+<body><header class="site-header"><div class="container header-inner"><a aria-label="WS Tools — início" class="logo" href="../"><img alt="Logo de Wendell Soares: astronauta azul e dourado" class="brand-mark" decoding="async" height="52" src="../assets/logo-wendell.webp" width="52"/><span><strong>WS <em>Tools</em></strong><small>FERRAMENTAS GRATUITAS</small></span></a><nav aria-label="Navegação principal" class="site-nav"><a href="../">Início</a><a href="../#catalogo">Ferramentas</a></nav><a class="nav-contact" href="https://wendellsoares.jor.br/" rel="noopener noreferrer" target="_blank">Sobre o criador ↗</a></div></header>
 <main id="conteudo"><section class="tool-hero"><div class="container"><nav aria-label="Você está aqui" class="breadcrumbs"><a href="../">WS Tools</a><span aria-hidden="true"> › </span><span>Separador de Faixas WS</span></nav><p class="eyebrow">FERRAMENTAS / ÁUDIO / MÚSICA</p><h1>Separador de Faixas WS</h1><p>Separe músicas em voz, bateria, baixo e outros instrumentos com inteligência artificial Demucs, diretamente no navegador, sem enviar seu áudio.</p></div></section><section class="tool-content"><div class="container">
 <div class="ws-tool-shell v11-grid">
-  <section class="ws-panel v11-stack">
-    <div class="ws-panel-head">
-      <div><span class="ws-kicker">SEPARAÇÃO NEURAL DE ÁUDIO</span><h2>Separe sua música</h2></div>
-      <span class="ws-status-pill">IA · HT-Demucs</span>
-    </div>
-    <div class="ws-control">
-      <label for="stem-file">Arquivo de áudio</label>
-      <input class="ws-tool-input" id="stem-file" type="file" accept="audio/*,.mp3,.wav,.flac,.m4a,.aac,.ogg,.opus">
-    </div>
-    <p id="stem-file-info" class="v11-small">Nenhum arquivo selecionado. Limite: 80 MB e 4 minutos.</p>
-    <div class="stem-model-note">
-      <strong>Primeira utilização: download do modelo de IA (aprox. 166 MB).</strong>
-      <p>O modelo é baixado uma vez e pode ficar salvo no cache deste navegador. O arquivo de música nunca é enviado para processamento remoto.</p>
-    </div>
-    <div class="stem-progress-wrap" aria-live="polite">
-      <div class="stem-progress-head"><span id="stem-progress-label">Aguardando arquivo</span><strong id="stem-progress-percent">0%</strong></div>
-      <progress id="stem-progress" max="100" value="0">0%</progress>
-    </div>
-    <div class="stem-actions">
-      <button class="btn btn-primary" id="stem-run" type="button" disabled>Separar com inteligência artificial</button>
-      <button class="btn" id="stem-cancel" type="button" hidden>Cancelar</button>
-    </div>
-    <p id="stem-status" class="ws-outcome" role="status" aria-live="polite">Selecione uma música para começar.</p>
-    <div class="stem-cache-row">
-      <span id="stem-cache-status" class="v11-small">O modelo será baixado somente quando você iniciar a separação.</span>
-      <button class="stem-clear-cache" id="stem-clear-model" type="button">Apagar modelo salvo</button>
-    </div>
-  </section>
-
-  <section class="ws-panel v11-stack">
-    <div class="ws-panel-head">
-      <div><span class="ws-kicker">RESULTADO DA IA</span><h2>Suas faixas separadas</h2></div>
-    </div>
-    <p class="v11-inline-note">Você receberá a voz, o instrumental completo e as três famílias instrumentais. Ouça cada faixa e baixe os arquivos WAV individualmente.</p>
-    <div id="stem-results" class="stem-results" hidden>
-      <article class="stem-card">
-        <div class="stem-card-title"><div><h3>Voz</h3><p>Vocal principal e backing vocals</p></div><span>01</span></div>
-        <audio id="stem-audio-vocals" controls preload="none"></audio>
-        <button class="btn stem-download" data-stem-download="vocals" type="button" disabled>Baixar voz · WAV</button>
-      </article>
-      <article class="stem-card">
-        <div class="stem-card-title"><div><h3>Instrumental completo</h3><p>Bateria + baixo + outros instrumentos</p></div><span>02</span></div>
-        <audio id="stem-audio-instrumental" controls preload="none"></audio>
-        <button class="btn stem-download" data-stem-download="instrumental" type="button" disabled>Baixar instrumental · WAV</button>
-      </article>
-      <article class="stem-card">
-        <div class="stem-card-title"><div><h3>Bateria</h3><p>Kit de bateria e percussões</p></div><span>03</span></div>
-        <audio id="stem-audio-drums" controls preload="none"></audio>
-        <button class="btn stem-download" data-stem-download="drums" type="button" disabled>Baixar bateria · WAV</button>
-      </article>
-      <article class="stem-card">
-        <div class="stem-card-title"><div><h3>Baixo</h3><p>Linha de baixo</p></div><span>04</span></div>
-        <audio id="stem-audio-bass" controls preload="none"></audio>
-        <button class="btn stem-download" data-stem-download="bass" type="button" disabled>Baixar baixo · WAV</button>
-      </article>
-      <article class="stem-card">
-        <div class="stem-card-title"><div><h3>Outros instrumentos</h3><p>Guitarras, teclados e demais elementos</p></div><span>05</span></div>
-        <audio id="stem-audio-other" controls preload="none"></audio>
-        <button class="btn stem-download" data-stem-download="other" type="button" disabled>Baixar outros instrumentos · WAV</button>
-      </article>
-    </div>
-    <p id="stem-empty" class="stem-empty">As faixas aparecerão aqui depois do processamento.</p>
-  </section>
+<section class="ws-panel v11-stack">
+<div class="ws-panel-head">
+<div><span class="ws-kicker">SEPARAÇÃO NEURAL DE ÁUDIO</span><h2>Separe sua música</h2></div>
+<span class="ws-status-pill">IA · HT-Demucs</span>
 </div>
-
+<div class="ws-control">
+<label for="stem-file">Arquivo de áudio</label>
+<input accept="audio/*,.mp3,.wav,.flac,.m4a,.aac,.ogg,.opus" class="ws-tool-input" id="stem-file" type="file"/>
+</div>
+<p class="v11-small" id="stem-file-info">Nenhum arquivo selecionado. Limite: 80 MB e 4 minutos.</p>
+<div class="stem-model-note">
+<strong>Primeira utilização: download do modelo de IA (aprox. 166 MB).</strong>
+<p>O modelo é baixado uma vez e pode ficar salvo no cache deste navegador. O arquivo de música nunca é enviado para processamento remoto.</p>
+</div>
+<div aria-live="polite" class="stem-progress-wrap">
+<div class="stem-progress-head"><span id="stem-progress-label">Aguardando arquivo</span><strong id="stem-progress-percent">0%</strong></div>
+<progress id="stem-progress" max="100" value="0">0%</progress>
+</div>
+<div class="stem-actions">
+<button class="btn btn-primary" disabled="" id="stem-run" type="button">Separar com inteligência artificial</button>
+<button class="btn" hidden="" id="stem-cancel" type="button">Cancelar</button>
+</div>
+<p aria-live="polite" class="ws-outcome" id="stem-status" role="status">Selecione uma música para começar.</p>
+<div class="stem-cache-row">
+<span class="v11-small" id="stem-cache-status">O modelo será baixado somente quando você iniciar a separação.</span>
+<button class="stem-clear-cache" id="stem-clear-model" type="button">Apagar modelo salvo</button>
+</div>
+</section>
+<section class="ws-panel v11-stack">
+<div class="ws-panel-head">
+<div><span class="ws-kicker">RESULTADO DA IA</span><h2>Suas faixas separadas</h2></div>
+</div>
+<p class="v11-inline-note">Você receberá a voz, o instrumental completo e as três famílias instrumentais. Ouça cada faixa e baixe os arquivos WAV individualmente.</p>
+<div class="stem-results" hidden="" id="stem-results">
+<article class="stem-card">
+<div class="stem-card-title"><div><h3>Voz</h3><p>Vocal principal e backing vocals</p></div><span>01</span></div>
+<audio controls="" id="stem-audio-vocals" preload="none"></audio>
+<button class="btn stem-download" data-stem-download="vocals" disabled="" type="button">Baixar voz · WAV</button>
+</article>
+<article class="stem-card">
+<div class="stem-card-title"><div><h3>Instrumental completo</h3><p>Bateria + baixo + outros instrumentos</p></div><span>02</span></div>
+<audio controls="" id="stem-audio-instrumental" preload="none"></audio>
+<button class="btn stem-download" data-stem-download="instrumental" disabled="" type="button">Baixar instrumental · WAV</button>
+</article>
+<article class="stem-card">
+<div class="stem-card-title"><div><h3>Bateria</h3><p>Kit de bateria e percussões</p></div><span>03</span></div>
+<audio controls="" id="stem-audio-drums" preload="none"></audio>
+<button class="btn stem-download" data-stem-download="drums" disabled="" type="button">Baixar bateria · WAV</button>
+</article>
+<article class="stem-card">
+<div class="stem-card-title"><div><h3>Baixo</h3><p>Linha de baixo</p></div><span>04</span></div>
+<audio controls="" id="stem-audio-bass" preload="none"></audio>
+<button class="btn stem-download" data-stem-download="bass" disabled="" type="button">Baixar baixo · WAV</button>
+</article>
+<article class="stem-card">
+<div class="stem-card-title"><div><h3>Outros instrumentos</h3><p>Guitarras, teclados e demais elementos</p></div><span>05</span></div>
+<audio controls="" id="stem-audio-other" preload="none"></audio>
+<button class="btn stem-download" data-stem-download="other" disabled="" type="button">Baixar outros instrumentos · WAV</button>
+</article>
+</div>
+<p class="stem-empty" id="stem-empty">As faixas aparecerão aqui depois do processamento.</p>
+</section>
+</div>
 <div class="stem-info-grid">
-  <div class="stem-info-card"><strong>Processamento local</strong><p>A música permanece no seu dispositivo. A conexão é usada para baixar o modelo e o motor de execução.</p></div>
-  <div class="stem-info-card"><strong>Modelo de IA de 166 MB</strong><p>O primeiro carregamento pode demorar. Se o navegador conseguir armazená-lo, os próximos usos evitam baixar o modelo novamente.</p></div>
-  <div class="stem-info-card"><strong>Computador recomendado</strong><p>Use Chrome ou Edge em computador com pelo menos 16 GB de RAM. Celulares podem ficar lentos ou fechar a página por falta de memória.</p></div>
+<div class="stem-info-card"><strong>Processamento local</strong><p>A música permanece no seu dispositivo. A conexão é usada para baixar o modelo e o motor de execução.</p></div>
+<div class="stem-info-card"><strong>Modelo de IA de 166 MB</strong><p>O primeiro carregamento pode demorar. Se o navegador conseguir armazená-lo, os próximos usos evitam baixar o modelo novamente.</p></div>
+<div class="stem-info-card"><strong>Computador recomendado</strong><p>Use Chrome ou Edge em computador com pelo menos 16 GB de RAM. Celulares podem ficar lentos ou fechar a página por falta de memória.</p></div>
 </div>
-
 <div class="explain"><h2>Como funciona?</h2><p>O HT-Demucs analisa a música em blocos de áudio e estima quatro fontes sonoras: bateria, baixo, outros instrumentos e voz. A ferramenta recompõe os blocos e gera arquivos WAV estéreo. A separação por IA estima cada fonte sonora, mas ainda pode produzir resíduos ou artefatos.</p></div>
 <div class="faq"><h2>Dúvidas frequentes</h2>
 <details><summary>Quais faixas a ferramenta separa?</summary><p>Voz, bateria, baixo e outros instrumentos. Também montamos uma faixa instrumental completa, somando as três faixas instrumentais.</p></details>
@@ -92,4 +90,4 @@
 </div>
 <div class="related-tools"><h2>Outras ferramentas gratuitas</h2><p><a href="../estudio-audio/">Estúdio de Áudio WS</a> · <a href="../gerenciador-metadados/">Metadados WS</a> · <a href="../legendas/">Legendas WS</a> · <a href="../conversor-imagens/">Conversor de imagens</a></p></div>
 </div></section></main>
-<footer class="footer"><div class="container"><div class="footer-top"><a aria-label="WS Tools — início" class="logo" href="../"><img class="brand-mark" src="../assets/logo-wendell.webp" alt="Logo de Wendell Soares: astronauta azul e dourado" width="52" height="52" decoding="async"><span><strong>WS <em>Tools</em></strong><small>FERRAMENTAS GRATUITAS</small></span></a><p class="footer-slogan">Ferramentas úteis para tarefas reais.<br><em>Sem complicar.</em></p></div><div class="footer-bottom"><span>Criado por <a href="https://wendellsoares.jor.br/" rel="noopener noreferrer" target="_blank">Wendell Soares</a> · © 2026</span><a href="../#catalogo">Todas as ferramentas ↗</a></div></div></footer></body></html>
+<footer class="footer"><div class="container"><div class="footer-top"><a aria-label="WS Tools — início" class="logo" href="../"><img alt="Logo de Wendell Soares: astronauta azul e dourado" class="brand-mark" decoding="async" height="52" src="../assets/logo-wendell.webp" width="52"/><span><strong>WS <em>Tools</em></strong><small>FERRAMENTAS GRATUITAS</small></span></a><p class="footer-slogan">Ferramentas úteis para tarefas reais.<br/><em>Sem complicar.</em></p></div><div class="footer-bottom"><span>Criado por <a href="https://wendellsoares.jor.br/" rel="noopener noreferrer" target="_blank">Wendell Soares</a> · © 2026</span><a href="../#catalogo">Todas as ferramentas ↗</a></div></div></footer></body></html>

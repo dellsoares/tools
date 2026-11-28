@@ -1,101 +1,154 @@
-# WS Tools
+# WS Tools — 100 ferramentas digitais gratuitas
 
-Portal brasileiro de ferramentas digitais gratuitas, sem cadastro, com até 10 usos por dia e por ferramenta, registrados localmente no navegador. Criado por Wendell Soares.
+Site oficial: https://dellsoares.github.io/tools/
+Categorias: https://dellsoares.github.io/tools/categorias/
+Criador: Wendell Soares — https://wendellsoares.jor.br/
 
-Website: https://dellsoares.github.io/ws-tools/
+O WS Tools oferece 100 ferramentas gratuitas em 13 categorias. Cada recurso tem página própria e instruções. Uso sem cadastro; os processamentos são limitados localmente a 10 por dia e por ferramenta. Alguns recursos dependem de APIs públicas ou bibliotecas carregadas pela internet.
 
-## Ferramentas
+## Marketing
 
-- [Gerador de link WhatsApp](https://dellsoares.github.io/ws-tools/gerador-link-whatsapp/): Cria links wa.me com mensagem opcional, cópia e QR Code. Não envia mensagens automaticamente.
-- [Contador de palavras e caracteres](https://dellsoares.github.io/ws-tools/contador-caracteres-palavras/): Conta palavras, caracteres, frases, parágrafos e linhas e estima tempo de leitura.
-- [Gerador de QR Code](https://dellsoares.github.io/ws-tools/gerador-qr-code/): Gera QR Codes para textos, links, Wi-Fi e Pix Copia e Cola completo.
-- [Timer Pomodoro](https://dellsoares.github.io/ws-tools/timer-pomodoro/): Temporizador de foco e descanso ajustável, com aviso sonoro e widget HTML para uso offline.
-- [Conversor de imagens JPG, PNG e WebP](https://dellsoares.github.io/ws-tools/conversor-imagens/): Converte imagens JPG, PNG e WebP no próprio navegador.
-- [Extrator de cores de imagem](https://dellsoares.github.io/ws-tools/extrator-paleta-imagem/): Extrai cores dominantes de fotos e artes e fornece códigos HEX e RGB.
-- [Compressor de imagens](https://dellsoares.github.io/ws-tools/compressor-imagem/): Reduz o peso de imagens com controle de qualidade e comparação de tamanho.
-- [Compressor de PDF](https://dellsoares.github.io/ws-tools/compressor-pdf/): Reduz visualmente o tamanho de PDFs por rasterização; pode remover texto selecionável, links e formulários.
-- [Imagens para PDF](https://dellsoares.github.io/ws-tools/imagens-para-pdf/): Reúne imagens em um PDF A4 e permite organizar a sequência.
-- [Gerador de links UTM](https://dellsoares.github.io/ws-tools/gerador-utm/): Monta URLs com parâmetros utm_source, utm_medium, utm_campaign e campos opcionais.
-- [Gerador de Meta Tags e SEO](https://dellsoares.github.io/ws-tools/gerador-meta-tags/): Gera title, meta description, canonical, robots, Open Graph e Twitter Cards.
-- [Redimensionador para redes sociais](https://dellsoares.github.io/ws-tools/redimensionador-redes-sociais/): Redimensiona imagens para formatos de Instagram, Stories, Reels, Facebook, LinkedIn e YouTube.
-- [Verificador de contraste WCAG](https://dellsoares.github.io/ws-tools/verificador-contraste/): Calcula contraste de cores e verifica critérios WCAG AA e AAA para texto normal e grande.
-- [Organizador de PDF](https://dellsoares.github.io/ws-tools/organizador-pdf/): Reordena, gira, remove páginas e combina PDFs preservando o conteúdo das páginas; usa PDF.js e pdf-lib via CDN.
-- [Limpador e formatador de textos](https://dellsoares.github.io/ws-tools/limpador-textos/): Remove espaços repetidos, organiza linhas e transforma capitalização de textos.
-- [Comparador de textos](https://dellsoares.github.io/ws-tools/comparador-textos/): Compara duas versões linha por linha e destaca linhas adicionadas, removidas e mantidas.
+- [Gerador de link WhatsApp](https://dellsoares.github.io/tools/gerador-link-whatsapp/): Crie links de conversa com número e mensagem pronta. Copie, teste ou gere um QR Code.
+- [Encurtador de Links WS](https://dellsoares.github.io/tools/encurtador-links/): Transforme URLs longas em links is.gd curtos. Escolha um final personalizado e copie em um clique.
+- [Gerador de Assinatura de E-mail](https://dellsoares.github.io/tools/gerador-assinatura-email/): Monte sua assinatura de e-mail profissional em HTML.
+- [Gerador de Cartão de Contato vCard](https://dellsoares.github.io/tools/gerador-vcard/): Crie cartões de contato .vcf para compartilhar ou salvar.
+- [Gerador de links UTM](https://dellsoares.github.io/tools/gerador-utm/): Monte URLs com parâmetros para identificar origem, canal e campanha dos seus acessos.
+- [Gerador de Meta Tags e SEO](https://dellsoares.github.io/tools/gerador-meta-tags/): Prepare title, description, canonical, robots e metadados para compartilhamento social.
+- [SEO Técnico WS](https://dellsoares.github.io/tools/seo-tecnico/): Gere e valide sitemap.xml, robots.txt e arquivos essenciais para indexação.
+- [Gerador de Schema WS](https://dellsoares.github.io/tools/gerador-schema/): Gere dados estruturados Schema.org JSON-LD para negócios locais, artigos, pessoas e FAQ, sem cadastro.
+- [Gerador de llms.txt WS](https://dellsoares.github.io/tools/gerador-llms-txt/): Organize um llms.txt descritivo com título, descrição, seções e links. Baixe o arquivo de texto para seu site.
+- [Calculadora de Anúncios Digitais WS](https://dellsoares.github.io/tools/calculadora-anuncios-digitais/): Calcule CTR, CPC, CPM, CPA, conversões e ROAS para campanhas.
 
-- [Estúdio de Áudio WS](https://dellsoares.github.io/ws-tools/estudio-audio/): grava pelo microfone, edita e analisa arquivos; reduz ruídos por classificação automática, perfil ou modelos neurais, encurta pausas, aplica fades, equalização, compressão e efeitos de voz. O áudio é processado no navegador.
+## Texto
 
-- [Metadados WS](https://dellsoares.github.io/ws-tools/gerenciador-metadados/): Lê, insere, edita e remove metadados de músicas e imagens; expõe tags de áudio, capas, EXIF, IPTC, XMP e GPS com processamento local.
+- [Organizador de Listas](https://dellsoares.github.io/tools/organizador-listas/): Organize, ordene, numere e remova duplicações de listas.
+- [Contador de palavras e caracteres](https://dellsoares.github.io/tools/contador-caracteres-palavras/): Conte palavras, caracteres, frases e parágrafos enquanto escreve. Veja limites e tempo de leitura.
+- [Limpador e formatador de textos](https://dellsoares.github.io/tools/limpador-textos/): Remova espaços extras, organize linhas e padronize a capitalização de textos.
+- [Comparador de textos](https://dellsoares.github.io/tools/comparador-textos/): Compare duas versões e destaque linhas adicionadas, removidas e mantidas.
+- [Número por Extenso WS](https://dellsoares.github.io/tools/numero-por-extenso/): Escreva valores monetários e números por extenso em português brasileiro. Copie o texto pronto.
+- [Conversor HTML e Markdown WS](https://dellsoares.github.io/tools/conversor-html-markdown/): Converta HTML em Markdown e Markdown em HTML no navegador, com cópia e download do resultado.
+- [Gerador de Declarações WS](https://dellsoares.github.io/tools/gerador-declaracoes/): Monte declaração de residência, comparecimento ou declaração livre com nome, documento, data e texto revisável.
 
+## Produtividade
 
-- [Legendas WS](https://dellsoares.github.io/ws-tools/legendas/): cria e edita legendas SRT/VTT, ajusta tempos e sincroniza falas com mídia local.
-- [OCR PDF WS](https://dellsoares.github.io/ws-tools/ocr-pdf/): reconhece texto em PDFs escaneados e imagens, exporta TXT e PDF pesquisável.
-- [Favicon & PWA WS](https://dellsoares.github.io/ws-tools/favicon-pwa/): gera ícones de site e PWA, manifest e snippet HTML em ZIP.
-- [SVG Studio WS](https://dellsoares.github.io/ws-tools/svg-studio/): valida, sanitiza, otimiza e converte SVG para PNG.
-- [SEO Técnico WS](https://dellsoares.github.io/ws-tools/seo-tecnico/): gera e valida sitemap.xml e robots.txt.
-- [Separador de Faixas WS](https://dellsoares.github.io/ws-tools/separador-voz/): usa HT-Demucs com IA no navegador para separar voz, bateria, baixo e outros instrumentos; o modelo de aproximadamente 166 MB é baixado sob demanda.
+- [Gerador de Eventos de Calendário](https://dellsoares.github.io/tools/gerador-eventos-calendario/): Prepare convites de calendário e baixe arquivos .ics.
+- [Timer Pomodoro](https://dellsoares.github.io/tools/timer-pomodoro/): Concentre-se com blocos de foco e pausas. Use online ou baixe o mini widget para seu computador.
+- [Contador de Dias WS](https://dellsoares.github.io/tools/contador-dias/): Calcule diferenças entre datas, dias úteis, feriados nacionais e prazos.
+- [Sorteador de Números WS](https://dellsoares.github.io/tools/sorteador-numeros/): Sorteie números e nomes, com ou sem repetição, usando aleatoriedade segura.
+- [Gerador de Calendário WS](https://dellsoares.github.io/tools/gerador-calendario/): Crie calendário mensal ou anual em português, destaque datas nacionais e baixe PDF para impressão.
+- [Criador de Etiquetas WS](https://dellsoares.github.io/tools/criador-etiquetas/): Monte etiquetas com nomes, endereços e códigos, defina linhas e colunas e baixe PDF A4 para imprimir.
 
-## Funcionamento e privacidade
+## Design e Imagem
 
-- As ferramentas processam textos, imagens, links e documentos no navegador, sem enviar o conteúdo para processamento remoto. Exceção de consulta online: Consulta CEP envia CEP ou endereço pesquisado diretamente ao serviço externo ViaCEP.
-- O Separador de Faixas WS carrega ONNX Runtime Web e o modelo HT-Demucs (aprox. 166 MB) sob demanda; a música é processada localmente e não é enviada para servidores.
-- Algumas páginas carregam bibliotecas de terceiros por CDN; o organizador de PDF usa PDF.js e pdf-lib, e o Estúdio de Áudio carrega o motor audio (audiojs) e módulos de processamento sob demanda.
-- Cada ferramenta aplica um limite local de até 10 usos por dia, por navegador. Esse controle não é um mecanismo de segurança e pode ser reiniciado ao limpar os dados do navegador.
-- Cada ferramenta tem página própria, instruções e perguntas frequentes.
+- [Conversor de imagens JPG, PNG e WebP](https://dellsoares.github.io/tools/conversor-imagens/): Converta imagens com ajuste de qualidade, comparação de tamanho e download. Tudo no navegador.
+- [Extrator de cores de imagem](https://dellsoares.github.io/tools/extrator-paleta-imagem/): Extraia até 6 cores dominantes de fotos e artes. Copie códigos HEX e RGB com um clique.
+- [Compressor de imagens](https://dellsoares.github.io/tools/compressor-imagem/): Reduza o peso de fotos para sites e redes com controle de qualidade e comparação de tamanho.
+- [Redimensionador para redes sociais](https://dellsoares.github.io/tools/redimensionador-redes-sociais/): Ajuste imagens para feed, Stories, Reels, Facebook, LinkedIn e YouTube.
+- [Verificador de contraste WCAG](https://dellsoares.github.io/tools/verificador-contraste/): Confira a relação de contraste das cores e os critérios de acessibilidade AA e AAA.
+- [Favicon & PWA WS](https://dellsoares.github.io/tools/favicon-pwa/): Gere favicons, ícones para aplicativos web, manifest e códigos HTML em ZIP.
+- [SVG Studio WS](https://dellsoares.github.io/tools/svg-studio/): Edite, valide, otimize e converta imagens vetoriais SVG no navegador.
+- [Conversor de Cores WS](https://dellsoares.github.io/tools/conversor-cores/): Transforme códigos HEX, RGB, RGBA, HSL, HSV e CMYK, com prévia e cópia.
+- [Calculadora de Proporção de Imagem WS](https://dellsoares.github.io/tools/calculadora-proporcao-imagem/): Calcule aspect ratio, proporções e dimensões em pixels mantendo o enquadramento.
+- [Foto 3×4 WS](https://dellsoares.github.io/tools/foto-3x4/): Corte foto em 3 × 4 cm, ajuste enquadramento e monte uma folha A4 para impressão em PDF ou JPG.
+- [HEIC para JPG WS](https://dellsoares.github.io/tools/heic-para-jpg/): Converta fotos HEIC/HEIF de iPhone em JPG ou PNG no navegador, inclusive em lote de até 10 arquivos.
+- [Marca-d'água WS](https://dellsoares.github.io/tools/marca-dagua/): Adicione marca-d'água por texto ou logotipo a até 10 imagens ou PDFs. Ajuste transparência e posição e baixe o lote.
+- [Editor de Imagens WS](https://dellsoares.github.io/tools/editor-imagens/): Edite até 10 imagens por vez: recorte central, rotação, espelhamento, brilho, contraste e saturação. Baixe ZIP.
+- [Criador de GIF Animado WS](https://dellsoares.github.io/tools/criador-gif-animado/): Crie GIFs de até 10 imagens, com ajuste de tamanho e intervalo.
+- [Gerador de Gráficos WS](https://dellsoares.github.io/tools/gerador-graficos/): Crie gráficos de barras, linhas e pizza, exportáveis em SVG ou PNG.
+- [Gerador de Gradientes CSS WS](https://dellsoares.github.io/tools/gerador-gradientes-css/): Monte gradientes lineares, radiais e cônicos e copie o código CSS.
 
-# WS Tools v13 — ferramentas novas
-- Conversor de Medidas WS: https://dellsoares.github.io/ws-tools/conversor-medidas/
-- Tomadas pelo Mundo WS: https://dellsoares.github.io/ws-tools/tomadas-pelo-mundo/
-- Contador de Dias WS: https://dellsoares.github.io/ws-tools/contador-dias/
-- Países do Mundo WS: https://dellsoares.github.io/ws-tools/paises-do-mundo/
-- Conversor de Cores WS: https://dellsoares.github.io/ws-tools/conversor-cores/
-- Informações do Dispositivo WS: https://dellsoares.github.io/ws-tools/informacoes-dispositivo/
-- Sorteador de Números WS: https://dellsoares.github.io/ws-tools/sorteador-numeros/
-- Calculadora de IMC e TMB WS: https://dellsoares.github.io/ws-tools/calculadora-imc-tmb/
-- Consulta CEP Brasil WS: https://dellsoares.github.io/ws-tools/consulta-cep/
-- Calculadora de Proporção de Imagem WS: https://dellsoares.github.io/ws-tools/calculadora-proporcao-imagem/
-- Categorias: https://dellsoares.github.io/ws-tools/categorias/
+## Áudio e Vídeo
 
+- [Estúdio de Áudio WS](https://dellsoares.github.io/tools/estudio-audio/): Grave, limpe ruídos, remova pausas, aplique fades e efeitos de voz. Analise e exporte seus áudios.
+- [Legendas WS](https://dellsoares.github.io/tools/legendas/): Crie, edite e sincronize legendas SRT e VTT com pré-visualização de áudio e vídeo.
+- [Separador de Faixas WS](https://dellsoares.github.io/tools/separador-voz/): Separe voz, bateria, baixo e outros instrumentos com inteligência artificial no navegador.
+- [Compressor de Vídeo WS](https://dellsoares.github.io/tools/compressor-video/): Reduza resolução e taxa de bits de vídeos e gere uma cópia WebM mais leve.
+- [Compressor de Áudio WS](https://dellsoares.github.io/tools/compressor-audio/): Comprima músicas e gravações em MP3 com bitrate ajustável.
+- [Extrair Áudio de Vídeo WS](https://dellsoares.github.io/tools/extrair-audio-video/): Extraia a faixa sonora de vídeos e salve em MP3 no próprio navegador.
 
-## WS Tools v14 — novas ferramentas
-- Mega Conversor PDF WS: https://dellsoares.github.io/ws-tools/mega-conversor-pdf/ — PDF para PNG/JPG/WebP, PPTX (slides como imagens), EPUB e TXT; imagens e TXT para PDF; PPTX e EPUB para PDF com extração de texto.
-- Compressor de Vídeo WS: https://dellsoares.github.io/ws-tools/compressor-video/ — redimensiona e regrava vídeos localmente em WebM com MediaRecorder; requer codecs compatíveis no navegador.
-- Compressor de Áudio WS: https://dellsoares.github.io/ws-tools/compressor-audio/ — converte áudio decodificável pelo navegador para MP3 com bitrate selecionável.
-- Extrair Áudio de Vídeo WS: https://dellsoares.github.io/ws-tools/extrair-audio-video/ — extrai a faixa sonora de vídeos e gera MP3 localmente.
+## Metadados
 
-## Processamento de mídia e privacidade
-- As ferramentas de vídeo usam APIs nativas do navegador (MediaRecorder, Canvas captureStream e Web Audio); o resultado de vídeo é WebM, não MP4. A gravação ocorre em tempo real.
-- As ferramentas de áudio usam Web Audio e MediaRecorder/encoder MP3 carregado sob demanda. O arquivo original não é enviado para servidores.
-- Mega Conversor PDF carrega PDF.js, pdf-lib, JSZip e PptxGenJS sob demanda. Arquivos permanecem no navegador.
-- Instagram URL downloaders não fazem parte desta versão: não há integração gratuita e autorizada com garantia de disponibilidade para baixar mídia por URL sem serviço externo.
+- [Metadados WS](https://dellsoares.github.io/tools/gerenciador-metadados/): Leia, edite, insira e remova tags de músicas e imagens. Gerencie capas, EXIF, IPTC, XMP e GPS.
+- [Metadados de PDF WS](https://dellsoares.github.io/tools/metadados-pdf/): Leia e edite propriedades básicas de PDFs, salvando uma cópia local.
+- [Metadados Office WS](https://dellsoares.github.io/tools/metadados-office/): Consulte autor, assunto e datas de documentos DOCX, XLSX e PPTX.
+- [Metadados de Vídeos WS](https://dellsoares.github.io/tools/metadados-video/): Consulte dimensões, duração e propriedades disponíveis de vídeos locais.
+- [Auditor de Metadados HTML WS](https://dellsoares.github.io/tools/auditor-metadados-html/): Analise title, description, canonical, Open Graph, robots e títulos HTML.
+- [Validador JSON-LD WS](https://dellsoares.github.io/tools/validador-jsonld/): Valide a sintaxe de dados estruturados Schema.org e campos essenciais.
 
-## Novas ferramentas (novembro de 2026)
-- [Gerador de Recibos WS](https://dellsoares.github.io/tools/gerador-recibos/)
-- [Calculadora de Taxas WS](https://dellsoares.github.io/tools/calculadora-taxas/)
-- [Calculadora de Preço/Hora WS](https://dellsoares.github.io/tools/calculadora-preco-hora/)
-- [Gerador de Schema WS](https://dellsoares.github.io/tools/gerador-schema/)
-- [Foto 3×4 WS](https://dellsoares.github.io/tools/foto-3x4/)
-- [Assinar PDF WS](https://dellsoares.github.io/tools/assinar-pdf/)
-- [Proteger PDF WS](https://dellsoares.github.io/tools/proteger-pdf/)
-- [HEIC para JPG WS](https://dellsoares.github.io/tools/heic-para-jpg/)
+## Saúde e Bem-estar
 
-## Ferramentas adicionadas ao WS Tools (lote 65)
-- [QR Code Pix WS](https://dellsoares.github.io/tools/qr-code-pix/)
-- [Marca-d'água WS](https://dellsoares.github.io/tools/marca-dagua/)
-- [Gerador de Propostas WS](https://dellsoares.github.io/tools/gerador-propostas/)
-- [Regra de Três WS](https://dellsoares.github.io/tools/calculadora-regra-tres/)
-- [Número por Extenso WS](https://dellsoares.github.io/tools/numero-por-extenso/)
-- [Conversor HTML e Markdown WS](https://dellsoares.github.io/tools/conversor-html-markdown/)
-- [Editor de Imagens WS](https://dellsoares.github.io/tools/editor-imagens/)
-- [Gerador de Calendário WS](https://dellsoares.github.io/tools/gerador-calendario/)
+- [Calculadora de IMC e TMB WS](https://dellsoares.github.io/tools/calculadora-imc-tmb/): Estime índice de massa corporal, metabolismo basal e gasto energético diário.
+- [Calculadora de Hidratação Diária WS](https://dellsoares.github.io/tools/calculadora-hidratacao/): Estime uma faixa informativa de consumo de água conforme peso e atividade.
+- [Relação Cintura-Altura WS](https://dellsoares.github.io/tools/calculadora-cintura-altura/): Compare cintura e altura por uma razão simples, complementar ao IMC.
+- [Frequência Cardíaca para Treinos WS](https://dellsoares.github.io/tools/calculadora-frequencia-cardiaca/): Estime frequência cardíaca máxima e faixas de intensidade de treino.
+- [Ritmo de Corrida e Caminhada WS](https://dellsoares.github.io/tools/calculadora-ritmo-corrida/): Calcule pace, velocidade média e previsão de tempo por distância.
+- [Calculadora de Horário de Sono WS](https://dellsoares.github.io/tools/calculadora-horario-sono/): Descubra horários de dormir ou acordar a partir da duração do descanso.
 
-## Ferramentas adicionadas no WS Tools (lote 74)
-- [Validador CPF/CNPJ WS](https://dellsoares.github.io/tools/validador-cpf-cnpj/)
-- [Calculadora de Consumo de Energia WS](https://dellsoares.github.io/tools/calculadora-consumo-energia/)
-- [Numerador de Páginas PDF WS](https://dellsoares.github.io/tools/numerador-pdf/)
-- [Ocultar Dados em PDF WS](https://dellsoares.github.io/tools/ocultar-dados-pdf/)
-- [Gerador de Declarações WS](https://dellsoares.github.io/tools/gerador-declaracoes/)
-- [Extrator de Tabelas PDF para CSV WS](https://dellsoares.github.io/tools/extrator-tabelas-pdf/)
-- [Criador de Etiquetas WS](https://dellsoares.github.io/tools/criador-etiquetas/)
-- [Gerador de llms.txt WS](https://dellsoares.github.io/tools/gerador-llms-txt/)
-- [Diretório DNS Brasil WS](https://dellsoares.github.io/tools/diretorio-dns-brasil/)
+## PDF e Documentos
+
+- [Compressor de PDF](https://dellsoares.github.io/tools/compressor-pdf/): Comprima PDFs por rasterização visual em três níveis de qualidade, direto no navegador.
+- [Imagens para PDF](https://dellsoares.github.io/tools/imagens-para-pdf/): Junte várias imagens em um PDF A4, organize a sequência e baixe sem cadastro.
+- [Organizador de PDF](https://dellsoares.github.io/tools/organizador-pdf/): Reordene, gire, remova páginas e combine vários PDFs em um único documento.
+- [OCR PDF WS](https://dellsoares.github.io/tools/ocr-pdf/): Reconheça textos em PDFs escaneados e imagens. Exporte TXT ou PDF pesquisável.
+- [Mega Conversor PDF WS](https://dellsoares.github.io/tools/mega-conversor-pdf/): Converta PDF, imagens, textos, apresentações e EPUB em formatos úteis.
+- [Assinar PDF WS](https://dellsoares.github.io/tools/assinar-pdf/): Insira assinatura visual digitada, desenhada ou em imagem sobre um PDF; gere um novo arquivo sem enviar o documento.
+- [Proteger PDF WS](https://dellsoares.github.io/tools/proteger-pdf/): Crie um PDF protegido por senha para abertura, sem upload do documento. Saiba as limitações da conversão visual.
+- [Numerador de Páginas PDF WS](https://dellsoares.github.io/tools/numerador-pdf/): Insira numeração sequencial em páginas de até 10 PDFs por lote, com posição, tamanho e número inicial.
+- [Ocultar Dados em PDF WS](https://dellsoares.github.io/tools/ocultar-dados-pdf/): Marque áreas sensíveis, aplique tarjas pretas e gere PDF rasterizado sem texto recuperável nas áreas ocultadas.
+- [Extrator de Tabelas PDF para CSV WS](https://dellsoares.github.io/tools/extrator-tabelas-pdf/): Extraia tabelas de PDFs com texto selecionável usando alinhamento de colunas e baixe CSV compatível com Excel.
+
+## Finanças e Negócios
+
+- [Calculadora de Margem de Lucro](https://dellsoares.github.io/tools/calculadora-margem-lucro/): Descubra sua margem, seu markup e o preço ideal de venda.
+- [Calculadora de Juros e Parcelas](https://dellsoares.github.io/tools/calculadora-juros-parcelas/): Calcule juros e simule prestações com taxa e período.
+- [Gerador de Recibos WS](https://dellsoares.github.io/tools/gerador-recibos/): Crie recibos personalizados, com valor por extenso, data, pagador e descrição. Visualize e baixe PDF no navegador.
+- [Calculadora de Taxas WS](https://dellsoares.github.io/tools/calculadora-taxas/): Calcule taxas de débito, crédito e parcelas. Veja quanto recebe e quanto cobrar para obter um valor líquido.
+- [Calculadora de Preço/Hora WS](https://dellsoares.github.io/tools/calculadora-preco-hora/): Calcule o valor mínimo de sua hora de serviço com faturamento desejado, custos, impostos e margem.
+- [QR Code Pix WS](https://dellsoares.github.io/tools/qr-code-pix/): Crie QR Code Pix estático com chave, valor opcional e código copia e cola. Gere PNG para imprimir, sem cadastro.
+- [Gerador de Propostas WS](https://dellsoares.github.io/tools/gerador-propostas/): Monte propostas comerciais com escopo, entregáveis, prazos e preços. Visualize e gere PDF e HTML sem cadastro.
+- [Financiamento Imobiliário SAC e Price WS](https://dellsoares.github.io/tools/simulador-financiamento-imobiliario/): Simule parcelas, juros totais e amortização por sistemas SAC e Price.
+- [Rentabilidade de Aluguel WS](https://dellsoares.github.io/tools/calculadora-rentabilidade-aluguel/): Calcule retorno bruto e líquido estimado sobre um imóvel.
+- [Calculadora de Comissões WS](https://dellsoares.github.io/tools/calculadora-comissoes/): Divida comissões por percentuais e parceiros, com resultados em reais.
+- [Calculadora de Ponto de Equilíbrio WS](https://dellsoares.github.io/tools/calculadora-ponto-equilibrio/): Descubra quanto precisa faturar e vender para cobrir custos fixos.
+
+## Tecnologia e Dados
+
+- [Gerador de Senhas Seguras](https://dellsoares.github.io/tools/gerador-senhas/): Gere senhas aleatórias seguras sem cadastro e copie em um clique.
+- [Formatador e Validador JSON](https://dellsoares.github.io/tools/formatador-json/): Valide e formate JSON, sem transmitir os dados.
+- [Conversor CSV e JSON](https://dellsoares.github.io/tools/conversor-csv-json/): Converta dados CSV e JSON, com visualização e download.
+- [Gerador de QR Code](https://dellsoares.github.io/tools/gerador-qr-code/): Crie QR Codes para links, Wi-Fi, textos e Pix Copia e Cola. Personalize a cor e baixe em PNG.
+- [Informações do Dispositivo WS](https://dellsoares.github.io/tools/informacoes-dispositivo/): Veja navegador, sistema, tela, resolução, idioma e recursos disponíveis.
+- [Validador CPF/CNPJ WS](https://dellsoares.github.io/tools/validador-cpf-cnpj/): Valide dígitos verificadores de CPF, CNPJ numérico ou alfanumérico de 2026. Sem consulta a dados cadastrais.
+- [Diretório DNS Brasil WS](https://dellsoares.github.io/tools/diretorio-dns-brasil/): DNS públicos, provedores brasileiros, hospedagem e operadoras com endereços verificados e fontes oficiais.
+- [Leitor de QR Code WS](https://dellsoares.github.io/tools/leitor-qr-code/): Leia QR Codes de imagens ou pela câmera, quando disponível.
+- [Testador de Regex WS](https://dellsoares.github.io/tools/testador-regex/): Teste padrões de expressão regular com destaques e contagem de ocorrências.
+
+## Cálculos e Conversões
+
+- [Calculadora de Porcentagens](https://dellsoares.github.io/tools/calculadora-porcentagens/): Calcule descontos e porcentagens com quatro modos práticos.
+- [Conversor de Medidas WS](https://dellsoares.github.io/tools/conversor-medidas/): Converta comprimento, massa, área, volume, temperatura, velocidade, pressão e muitas outras unidades.
+- [Regra de Três WS](https://dellsoares.github.io/tools/calculadora-regra-tres/): Resolva regra de três direta e inversa gratuitamente, com cálculo passo a passo e exemplos fáceis.
+- [Calculadora de Consumo de Energia WS](https://dellsoares.github.io/tools/calculadora-consumo-energia/): Estime kWh e custo mensal de eletrodomésticos informando potência, horas, dias, quantidade e tarifa.
+- [Calculadora Científica WS](https://dellsoares.github.io/tools/calculadora-cientifica/): Resolva expressões com potências, raízes, trigonometria, logaritmos e fatoriais.
+
+## Consultas e Geografia
+
+- [Tomadas pelo Mundo WS](https://dellsoares.github.io/tools/tomadas-pelo-mundo/): Consulte tipos de plugue, tensão e frequência elétrica por país antes de viajar.
+- [Países do Mundo WS](https://dellsoares.github.io/tools/paises-do-mundo/): Explore nomes em português e originais, capitais, idiomas, gentílicos e moedas.
+- [Consulta CEP Brasil WS](https://dellsoares.github.io/tools/consulta-cep/): Busque endereço por CEP ou localize CEPs por cidade, estado e logradouro.
+- [Estados do Brasil WS](https://dellsoares.github.io/tools/estados-do-brasil/): Explore mapa clicável das 27 UFs, capitais, regiões e dados oficiais.
+
+## Casa e Cotidiano
+
+- [Calculadora de Tinta para Paredes WS](https://dellsoares.github.io/tools/calculadora-tinta/): Estime litros e latas de tinta para uma pintura.
+- [Calculadora de Pisos e Revestimentos WS](https://dellsoares.github.io/tools/calculadora-pisos/): Descubra quantidade de peças e caixas para pisos e paredes.
+- [Calculadora de Combustível para Viagem WS](https://dellsoares.github.io/tools/calculadora-combustivel-viagem/): Estime litros, combustível, pedágios e custo de uma viagem.
+- [Idade de Cães e Gatos WS](https://dellsoares.github.io/tools/idade-caes-gatos/): Estime a idade humana equivalente de cães e gatos conforme idade e porte.
+
+## Privacidade e funcionamento
+
+- Cálculos e edições dos arquivos são feitos no navegador, exceto consultas externas explicitamente identificadas.
+- Algumas funções usam bibliotecas carregadas por CDN. O mapa de estados usa malhas geográficas derivadas do IBGE.
+- Estimativas de saúde e finanças não substituem orientação profissional.
+- Para resultados recentes de população e área, o guia dos estados consulta APIs públicas do IBGE quando disponíveis.
+- O convite de apoio ao projeto é opcional, aparece após uso e pode ser fechado por 30 dias.
