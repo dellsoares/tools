@@ -1,0 +1,12 @@
+WS TOOLS V74 — 28 DE NOVEMBRO DE 2026
+PACOTE COMPLETO PARA GITHUB PAGES: dellsoares/tools
+
+1. Extraia os arquivos e pastas deste ZIP na RAIZ do repositório, branch main, substituindo arquivos anteriores. Não envie o ZIP inteiro como um único arquivo da página.
+2. Novas ferramentas: Validador CPF/CNPJ alfanumérico, Calculadora de Consumo de Energia, Numerador de PDF, Ocultação de Dados em PDF, Gerador de Declarações, Extrator de Tabelas PDF para CSV, Criador de Etiquetas, Gerador de llms.txt e Diretório DNS Brasil. O Guia Mundial de Países foi AMPLIADO, sem duplicar a ferramenta.
+3. O catálogo contém 74 ferramentas. Foram atualizados home, categorias e sitemap. Nenhuma ferramenta anterior foi removida.
+4. O modo de proprietário continua na página /proprietario/, com a chave que você já tem. NÃO publique arquivos de chave privada no GitHub. Este controle é local, não autenticação forte.
+5. Mantidos os lotes de até 10 arquivos nas rotinas compatíveis. O numerador PDF e o extrator de tabelas aceitam até 10 PDFs por lote. A ocultação visual usa um PDF por vez, pois exige selecionar manualmente as áreas a ocultar.
+6. Diretório DNS: algumas hospedagens e operadoras NÃO possuem endereços universais. A lista distingue DNS recursivo, DNS de domínios e operadoras. Confirme dados críticos com o fornecedor antes de alterar.
+7. Guia de países: 249 entradas ISO 3166-1, incluindo territórios. A base local inclui capital, gentilício quando disponível, idiomas, nomes de moedas, códigos ISO, domínios territoriais, área, prefixos, fusos e descrição breve. Dados são referências gerais e devem ser confirmados para processos formais.
+8. Ocultação PDF: a rotina reconstrói as páginas como imagens antes de exportar para evitar manter texto selecionável sob a tarja; isso reduz a qualidade textual/vetorial e NÃO garante higienização contra todas as possibilidades forenses, anexos ou metadados em versões diferentes. Confira o PDF final antes de compartilhar.
+9. Teste as bibliotecas externas e downloads no navegador publicado após enviar ao GitHub. O pacote é entregue como arquivos prontos para upload; NÃO houve publicação automática.

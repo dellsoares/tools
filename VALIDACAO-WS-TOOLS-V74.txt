@@ -1,0 +1,10 @@
+WS Tools v74 — Relatório de validação (28/11/2026)
+• Catálogo: 74 cards únicos, 74 links no diretório por categorias e 76 URLs únicas no sitemap (incluindo home/categorias).
+• 249 códigos ISO 3166-1 únicos, 230 gentílicos em português preenchidos; 19 sem forma verificada. Nomes de moedas enriquecidos e resumos derivados de campos locais.
+• Diretório DNS: 26 entradas com classificação, fontes e datas. Apenas serviços com IPs verificáveis apresentam endereços fixos.
+• Javascript: arquivos revisados com node --check, sem erro de sintaxe.
+• Páginas: referências locais a recursos CSS/JS verificadas; links individuais e canônicas revisados.
+• Teste funcional com navegador injetado: consulta Japão e moeda JPY, busca BRL, diretório DNS e GiGaDNS, validação de CPF: passaram, sem erros JS.
+• Controle do proprietário, scripts antigos de lote e página /proprietario/ idênticos ao ZIP V65.
+• Limitação: o ambiente bloqueou a abertura direta de URL/arquivo no Chromium. Testes de bibliotecas PDF em arquivo real e integrações externas devem ser repetidos depois da publicação.
+• Este pacote não foi publicado no GitHub.

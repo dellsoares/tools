@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "validador-cpf-cnpj",
+    "name": "Validador CPF/CNPJ WS",
+    "category": "utilitarios",
+    "desc": "Valide dígitos verificadores de CPF, CNPJ numérico ou alfanumérico de 2026. Sem consulta a dados cadastrais."
+  },
+  {
+    "slug": "calculadora-consumo-energia",
+    "name": "Calculadora de Consumo de Energia WS",
+    "category": "utilitarios",
+    "desc": "Estime kWh e custo mensal de eletrodomésticos informando potência, horas, dias, quantidade e tarifa."
+  },
+  {
+    "slug": "numerador-pdf",
+    "name": "Numerador de Páginas PDF WS",
+    "category": "utilitarios",
+    "desc": "Insira numeração sequencial em páginas de até 10 PDFs por lote, com posição, tamanho e número inicial."
+  },
+  {
+    "slug": "ocultar-dados-pdf",
+    "name": "Ocultar Dados em PDF WS",
+    "category": "utilitarios",
+    "desc": "Marque áreas sensíveis, aplique tarjas pretas e gere PDF rasterizado sem texto recuperável nas áreas ocultadas."
+  },
+  {
+    "slug": "gerador-declaracoes",
+    "name": "Gerador de Declarações WS",
+    "category": "texto",
+    "desc": "Monte declaração de residência, comparecimento ou declaração livre com nome, documento, data e texto revisável."
+  },
+  {
+    "slug": "extrator-tabelas-pdf",
+    "name": "Extrator de Tabelas PDF para CSV WS",
+    "category": "utilitarios",
+    "desc": "Extraia tabelas de PDFs com texto selecionável usando alinhamento de colunas e baixe CSV compatível com Excel."
+  },
+  {
+    "slug": "criador-etiquetas",
+    "name": "Criador de Etiquetas WS",
+    "category": "produtividade",
+    "desc": "Monte etiquetas com nomes, endereços e códigos, defina linhas e colunas e baixe PDF A4 para imprimir."
+  },
+  {
+    "slug": "gerador-llms-txt",
+    "name": "Gerador de llms.txt WS",
+    "category": "marketing",
+    "desc": "Organize um llms.txt descritivo com título, descrição, seções e links. Baixe o arquivo de texto para seu site."
+  }
+]
