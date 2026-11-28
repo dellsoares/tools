@@ -1,0 +1,16 @@
+(()=>{'use strict';const {$,required,say,link,clearDownloads,canvasBlob,copyText,consume,handle,nval}=WS65;
+const canvas=$('pix-canvas'),ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+const tlv=(id,value)=>{const len=new TextEncoder().encode(value).length;if(len>99)throw Error('Campo Pix acima de 99 bytes; reduza os textos.');return id+String(len).padStart(2,'0')+value};
+const ascii=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9 ._\-/]/g,'').trim();
+const crc16=s=>{let crc=0xffff;for(const b of new TextEncoder().encode(s)){crc^=b<<8;for(let j=0;j<8;j++)crc=(crc&0x8000)?((crc<<1)^0x1021)&0xffff:(crc<<1)&0xffff}return crc.toString(16).toUpperCase().padStart(4,'0')};
+const validKey=s=>s.length<=77&&(/^[0-9]{11}$/.test(s)||/^[0-9]{14}$/.test(s)||/^\+[1-9][0-9]{7,14}$/.test(s)||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s)||/^[0-9a-fA-F]{8}-(?:[0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$/.test(s));
+handle(async()=>{const key=required('pix-chave','a chave Pix');if(!validKey(key))throw Error('Informe uma chave Pix válida: CPF, CNPJ, e-mail, telefone internacional ou UUID.');
+const name=ascii(required('pix-nome','nome do recebedor')).slice(0,25),city=ascii(required('pix-cidade','cidade')).slice(0,15);if(!name||!city)throw Error('Nome e cidade precisam conter letras ou números.');
+const txid=$('pix-txid').value.trim()||'***';if(txid!=='***'&&!/^[a-zA-Z0-9]{1,25}$/.test(txid))throw Error('O identificador deve ter 1 a 25 letras ou números.');
+let amount='';const val=$('pix-valor').value.trim();if(val){const n=nval(val);if(!Number.isFinite(n)||n<=0||n>99999999.99||Math.abs(n*100-Math.round(n*100))>.001)throw Error('Valor positivo com no máximo duas casas decimais.');amount=tlv('54',n.toFixed(2))}
+let merchant=tlv('00','br.gov.bcb.pix')+tlv('01',key);const descr=ascii($('pix-desc').value.trim()).slice(0,60);if(descr)merchant+=tlv('02',descr);if(new TextEncoder().encode(merchant).length>99)throw Error('Chave e descrição muito longas. Reduza a descrição.');
+const payload=tlv('00','01')+tlv('26',merchant)+tlv('52','0000')+tlv('53','986')+amount+tlv('58','BR')+tlv('59',name)+tlv('60',city)+tlv('62',tlv('05',txid))+'6304';const code=payload+crc16(payload);
+if(!window.WSQR)throw Error('Codificador de QR Code não está disponível.');const raw=new TextEncoder().encode(code),qr=new window.WSQR(-1,1);qr.addData(String.fromCharCode(...raw));qr.make();const n=qr.getModuleCount(),margin=4,sz=600,step=sz/(n+margin*2);canvas.width=sz;canvas.height=sz;ctx.fillStyle='#fff';ctx.fillRect(0,0,sz,sz);ctx.fillStyle='#091c2f';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x)){const sx=Math.floor((x+margin)*step),sy=Math.floor((y+margin)*step),ex=Math.ceil((x+margin+1)*step),ey=Math.ceil((y+margin+1)*step);ctx.fillRect(sx,sy,ex-sx,ey-sy)}
+const blob=await canvasBlob(canvas);clearDownloads();link('pix-baixar',blob,'qr-pix-ws-tools.png');$('pix-copia').value=code;$('pix-copiar').disabled=false;consume();say('QR Code estático gerado. Confira a chave e faça um teste em seu aplicativo bancário antes de compartilhar.');});
+$('pix-copiar').onclick=async()=>{try{await copyText($('pix-copia').value);say('Código Pix copiado.')}catch(e){say(e.message,true)}};
+})();
