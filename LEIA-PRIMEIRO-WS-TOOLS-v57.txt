@@ -1,0 +1,15 @@
+WS TOOLS — ATUALIZAÇÃO 57 FERRAMENTAS (28/11/2026)
+
+1. Suba todos os arquivos e pastas do conteúdo desta pasta para a raiz do repositório GitHub "dellsoares/tools" (ramo main).
+2. Não apague os 49 recursos anteriores; esta é a versão completa com as novas 8 ferramentas.
+3. O GitHub Pages estará disponível em https://dellsoares.github.io/tools/
+4. Confira na home: 57 ferramentas. Confirme links das oito novas páginas e a categoria.
+5. Para seu modo ilimitado, ABRA a página https://dellsoares.github.io/tools/proprietario/ e use a chave recebida em ARQUIVO SEPARADO. Nunca publique a chave privada no GitHub.
+6. Lotes: compressor de imagens, compressor de PDF, conversor de imagens, compressor de áudio, compressor de vídeo, extrator de áudio de vídeo e HEIC para JPG permitem até 10 arquivos por vez; limite diário é de 10 operações por ferramenta, no navegador, e 1 lote concluído = 1 operação. Imagens para PDF / Mega Conversor (imagens para PDF) também foram ajustados para 10 imagens por PDF.
+7. Aviso PDF: "Proteger PDF" rasteriza as páginas. Isso remove texto selecionável, links, formulários e assinaturas preexistentes. "Assinar PDF" insere apenas assinatura visual, sem certificação digital.
+8. Bibliotecas PDF e HEIC carregam pela internet. Fotos e documentos são processados localmente no navegador (sem upload para o WS Tools).
+9. O modo proprietário é uma conveniência no navegador, não autenticação forte. O controle de uso é local; usuários com ferramentas de desenvolvedor podem modificá-lo. Exclusividade real exigiria backend.
+
+Arquivos alterados: index.html, categorias/index.html, sitemap.xml, llms.txt, assets/catalogo.js, assets/ws-usage.js, assets/compressor-imagem.js, assets/compressor-pdf.js, assets/conversor-imagens.js, assets/v14-media-tools.js, assets/imagens-para-pdf.js, assets/mega-conversor-pdf.js, seis páginas já existentes; adicionados assets/ws57.css, assets/ws57-tools.js, assets/ws57-batch-common.js, oito pastas de ferramentas e pagina /proprietario/.
+
+Nenhuma publicação foi feita automaticamente; é necessário enviar os arquivos ao GitHub.

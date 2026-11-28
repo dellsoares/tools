@@ -68,3 +68,13 @@ Website: https://dellsoares.github.io/ws-tools/
 - As ferramentas de áudio usam Web Audio e MediaRecorder/encoder MP3 carregado sob demanda. O arquivo original não é enviado para servidores.
 - Mega Conversor PDF carrega PDF.js, pdf-lib, JSZip e PptxGenJS sob demanda. Arquivos permanecem no navegador.
 - Instagram URL downloaders não fazem parte desta versão: não há integração gratuita e autorizada com garantia de disponibilidade para baixar mídia por URL sem serviço externo.
+
+## Novas ferramentas (novembro de 2026)
+- [Gerador de Recibos WS](https://dellsoares.github.io/tools/gerador-recibos/)
+- [Calculadora de Taxas WS](https://dellsoares.github.io/tools/calculadora-taxas/)
+- [Calculadora de Preço/Hora WS](https://dellsoares.github.io/tools/calculadora-preco-hora/)
+- [Gerador de Schema WS](https://dellsoares.github.io/tools/gerador-schema/)
+- [Foto 3×4 WS](https://dellsoares.github.io/tools/foto-3x4/)
+- [Assinar PDF WS](https://dellsoares.github.io/tools/assinar-pdf/)
+- [Proteger PDF WS](https://dellsoares.github.io/tools/proteger-pdf/)
+- [HEIC para JPG WS](https://dellsoares.github.io/tools/heic-para-jpg/)
