@@ -78,3 +78,13 @@ Website: https://dellsoares.github.io/ws-tools/
 - [Assinar PDF WS](https://dellsoares.github.io/tools/assinar-pdf/)
 - [Proteger PDF WS](https://dellsoares.github.io/tools/proteger-pdf/)
 - [HEIC para JPG WS](https://dellsoares.github.io/tools/heic-para-jpg/)
+
+## Ferramentas adicionadas ao WS Tools (lote 65)
+- [QR Code Pix WS](https://dellsoares.github.io/tools/qr-code-pix/)
+- [Marca-d'água WS](https://dellsoares.github.io/tools/marca-dagua/)
+- [Gerador de Propostas WS](https://dellsoares.github.io/tools/gerador-propostas/)
+- [Regra de Três WS](https://dellsoares.github.io/tools/calculadora-regra-tres/)
+- [Número por Extenso WS](https://dellsoares.github.io/tools/numero-por-extenso/)
+- [Conversor HTML e Markdown WS](https://dellsoares.github.io/tools/conversor-html-markdown/)
+- [Editor de Imagens WS](https://dellsoares.github.io/tools/editor-imagens/)
+- [Gerador de Calendário WS](https://dellsoares.github.io/tools/gerador-calendario/)

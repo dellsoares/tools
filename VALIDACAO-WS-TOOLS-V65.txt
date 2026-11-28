@@ -1,0 +1,12 @@
+WS TOOLS v65 — TESTES DE ENTREGA
+
+- Catálogo e categorias: 65 links, sem duplicações.
+- Sitemap: 67 URLs únicas (65 ferramentas, início e categorias).
+- Estrutura das novas páginas: metadados canônicos, FAQ/JSON-LD, scripts e recursos locais verificados.
+- JS: node --check dos novos scripts sem erros.
+- Controle do proprietário: assets/ws-usage.js idêntico ao pacote v57; a mesma chave continua válida.
+- Lotes antigos: scripts de compressão/conversão v57 e página do proprietário preservados sem alteração.
+- Testes de navegador com HTML injetado: QR Code Pix (CRC 1D3D do exemplo oficial do Banco Central), regra de três direta/inversa, número por extenso (inclusive milhões), editor de 2 imagens, marca d'água em 2 imagens: PASSOU.
+- Testes de interface por simuladores de dependências externas: proposta, calendário de 12 meses, HTML/Markdown: PASSOU. Esses testes NÃO equivalem à execução real das bibliotecas PDF/Markdown nem à verificação dos arquivos finais por aplicativo externo.
+- Restrição deste ambiente: a navegação automatizada para o servidor local foi bloqueada; o teste real com bibliotecas externas em ambiente publicado deve ser feito depois do deploy.
+- Sem alterações automáticas no GitHub. Publicação manual necessária.

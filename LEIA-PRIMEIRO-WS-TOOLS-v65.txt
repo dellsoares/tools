@@ -1,0 +1,15 @@
+WS TOOLS — VERSÃO 65 FERRAMENTAS (28/11/2026)
+
+PACOTE COMPLETO para GitHub Pages, repositório dellsoares/tools.
+1. Extraia todo o conteúdo deste ZIP e envie arquivos/pastas para a raiz do repositório no branch main, substituindo os de mesmo nome.
+2. Mantenha a página /proprietario/ e a chave PRIVADA anterior. A versão v65 preserva integralmente o mesmo controle de proprietário do pacote v57.
+3. Esta versão adiciona oito ferramentas: QR Code Pix, Marca-d'água, Gerador de Propostas, Regra de Três, Número por Extenso, HTML/Markdown, Editor de Imagens, Gerador de Calendário.
+4. A página inicial, categorias, catálogo e sitemap.xml passam a listar 65 ferramentas. As páginas existentes, bem como os limites de lote de até 10 arquivos implementados na versão anterior, foram preservados.
+5. A geração de QR Code Pix é estática e NÃO confirma pagamentos. Teste sempre em seu aplicativo bancário antes de enviar.
+6. A marca-d'água em PDFs usa pdf-lib e mantém as páginas vetoriais, salvo limitações do documento de origem; arquivos criptografados não são editáveis por essa rotina.
+7. Nos recursos de imagem/PDF, limite de até 10 arquivos por operação e até 10 operações diárias para visitantes. Seu acesso ilimitado local continua configurável em /proprietario/ sem trocar a chave.
+8. Bibliotecas externas carregadas por CDN: JSZip, pdf-lib, jsPDF, marked, DOMPurify, Turndown. O processamento dos seus arquivos ocorre no navegador; sem upload de imagens/documentos para WS Tools.
+9. O editor de imagens oferece recorte CENTRAL em proporções fixas. O calendário destaca apenas datas nacionais FIXAS, não feriados móveis, estaduais e municipais.
+10. Esta é uma versão de código pronta para subir, mas a publicação no GitHub não é automática. Teste os fluxos após publicação.
+
+CUIDADOS: Não coloque o arquivo de CHAVE PRIVADA do proprietário dentro do repositório. Como o limite é local, usuários técnicos podem alterá-lo; exclusividade forte requer backend/autenticação.
