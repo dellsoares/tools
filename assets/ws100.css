@@ -32,3 +32,53 @@
 @media(max-width:750px){.ws13-home-categories{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.ws-support-card{right:10px;bottom:10px;padding:13px 14px;width:calc(100vw - 20px);font-size:.77rem}.ws-support-actions a{flex:1;padding:10px 5px}.ws13-category-chip small{text-align:left}.ws100-keypad{gap:4px}.ws100-keypad button{padding:10px 1px}}
 @media(prefers-reduced-motion:reduce){.ws-support-card{animation:none}.ws100-br-map path{transition:none}}
+
+/* WS Tools — hero com astronauta aprovado. Apenas a home, sem alterar HTML ou textos. */
+.hero:has(> .ws13-hero-center){
+  display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden;
+  min-height:clamp(440px,36vw,570px);padding:70px 0 86px;
+  text-align:left;background:#04152e;border-bottom:1px solid #203c59;
+}
+.hero:has(> .ws13-hero-center)::before{
+  content:"";display:block;position:absolute;inset:0;z-index:-1;
+  width:auto;height:auto;border:0;border-radius:0;box-shadow:none;
+  background-image:linear-gradient(90deg,#04152e 0%,rgba(4,21,46,.92) 29%,rgba(4,21,46,.32) 48%,transparent 64%),url("./ws-hero-astronauta.webp");
+  background-size:100% 100%,auto 108%;background-repeat:no-repeat;
+  background-position:center,right max(0px,calc((100vw - 1360px) / 2)) center;
+  pointer-events:none;
+}
+.hero:has(> .ws13-hero-center)::after{display:none}
+.hero > .ws13-hero-center{align-items:flex-start;position:relative;z-index:1;min-width:0}
+.hero > .ws13-hero-center > *{width:100%;max-width:54%}
+.hero > .ws13-hero-center .eyebrow{justify-content:flex-start;color:#f8d379;margin-bottom:0}
+.hero > .ws13-hero-center h1{font-size:clamp(2.35rem,4.45vw,4.25rem);line-height:1.10;letter-spacing:-.055em;margin:24px 0 20px;color:#f8fbff;overflow-wrap:normal}
+.hero > .ws13-hero-center h1 em{background:linear-gradient(100deg,#ffe4a4,#f3bd48);background-clip:text;color:transparent;font-weight:800}
+.hero > .ws13-hero-center .hero-lead{margin:0 0 24px;color:#d2deef;font-size:clamp(1rem,1.25vw,1.12rem);line-height:1.65}
+.hero > .ws13-hero-center .ws13-hero-search{margin:0;background:#0b203b;border-color:#42627e;box-shadow:0 12px 32px #0004}
+.hero > .ws13-hero-center .ws13-hero-search input{min-width:0}
+.hero > .ws13-hero-center .ws13-hero-search input:focus-visible{outline:2px solid #8bceff;outline-offset:0}
+.hero > .ws13-hero-center .ws13-hero-examples{justify-content:flex-start;margin:14px 0 0;color:#b8c9df}
+@media(max-width:900px){
+  .hero:has(> .ws13-hero-center){min-height:0;padding:52px 0 0;display:block;text-align:center}
+  .hero:has(> .ws13-hero-center)::before{display:none}
+  .hero > .ws13-hero-center{align-items:center}
+  .hero > .ws13-hero-center > *{max-width:min(100%,650px)}
+  .hero > .ws13-hero-center .eyebrow,.hero > .ws13-hero-center .ws13-hero-examples{justify-content:center}
+  .hero > .ws13-hero-center h1{font-size:clamp(2.15rem,6.3vw,3.8rem);margin:20px auto 18px}
+  .hero > .ws13-hero-center .hero-lead{margin:0 auto 22px}
+  .hero > .ws13-hero-center .ws13-hero-search{margin:0 auto}
+  .hero:has(> .ws13-hero-center)::after{
+    content:"";display:block;position:relative;inset:auto;opacity:1;width:100%;height:clamp(235px,52vw,385px);
+    margin-top:10px;pointer-events:none;
+    background-image:linear-gradient(180deg,#04152e,transparent 17%),url("./ws-hero-astronauta.webp");
+    background-repeat:no-repeat;background-size:100% 100%,auto 100%;background-position:center,right 48% bottom;
+  }
+}
+@media(max-width:520px){
+  .hero:has(> .ws13-hero-center){padding-top:37px}
+  .hero > .ws13-hero-center .ws13-hero-search{flex-direction:row;gap:5px;padding:6px}
+  .hero > .ws13-hero-center .ws13-hero-search input{width:auto;flex:1;padding:10px 8px;font-size:16px}
+  .hero > .ws13-hero-center .ws13-hero-search button{width:auto;flex:0 0 auto;padding:10px 12px}
+  .hero > .ws13-hero-center .ws13-hero-examples{gap:6px;font-size:.76rem}
+  .hero:has(> .ws13-hero-center)::after{height:clamp(220px,68vw,315px);background-position:center,right bottom}
+}
